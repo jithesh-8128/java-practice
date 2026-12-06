@@ -14,17 +14,43 @@ public class milkbucket {
     
     for(int i = 0; i<= 99 ; i++){
       if(i%3==2){
-
+      if(a-x[0]>=x[2]){
+        x[0]=x[2]+x[0];
+        x[2]=0;
       }
-      else {
-if(){
-   
-}
+      else{
+        x[2] = x[2]-(a-x[0]);
+        x[0] = a;
+        
       }
-    
-
-    x[]
+      }
+      if(i%3==1){
+      if(c-x[2]>=x[1]){
+        x[2]=x[1]+x[2];
+        x[1]=0;
+      }
+      else{
+        x[1] = x[1]-(c-x[2]);
+        x[2] = c;
+        
+      }
+      }
+      if(i%3==0){
+      if(b-x[1]>=x[0]){
+        x[1]=x[0]+x[1];
+        x[0]=0;
+      }else{
+        x[0] = x[0]-(b-x[1]);
+        x[1] = b;
+        
+      }
+      }
+      
+      
     }
+    System.out.println(x[0]);
+    System.out.println(x[1]);
+    System.out.println(x[2]);
 
  }
 }

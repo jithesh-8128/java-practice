@@ -1,7 +1,9 @@
+import java.io.*;
 import java.util.Scanner;
 public class milkbucket {
- public static void main(String[] args) {
-    Scanner scanner = new Scanner(System.in);
+ public static void main(String[] args) throws IOException {
+    Scanner scanner = new Scanner(new File("mixmilk.in"));
+    PrintWriter out = new PrintWriter("mixmilk.out");
     int[] x = new int[3];
     int a = scanner.nextInt();
     x[0]=scanner.nextInt();
@@ -48,9 +50,10 @@ public class milkbucket {
       
       
     }
-    System.out.println(x[0]);
-    System.out.println(x[1]);
-    System.out.println(x[2]);
+    out.println(x[0]);
+    out.println(x[1]);
+    out.println(x[2]);
+    out.close();
 
  }
 }

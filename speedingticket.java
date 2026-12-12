@@ -35,7 +35,8 @@ public class speedingticket {
             for(int j = pos; j < pos+array2[i-1];j++){
                 b[j]=array2[i];
                 }
-                pos = pos + array2[i-1];
+                pos = pos 
+                + array2[i-1];
             }
         }
         

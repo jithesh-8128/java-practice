@@ -11,3 +11,8 @@ no mistakes]
 Problem 3. The Cow-Signal
 needed help finding extra line when k = 1
 using simulation]
+
+[USACO 2015 December Contest, Bronze
+Problem 2. Speeding Ticket
+needed help implementing the 100 array logic and finding the j<pos + array1[i-1]
+using simulation]

@@ -3,18 +3,13 @@ import java.util.Scanner;
 
 public class blockgame {
     public static void main(String[] args)throws IOException {
-        //Scanner scanner = new Scanner(new File("blocks.in"));
-        //PrintWriter out = new PrintWriter("blocks.out");
-        Scanner scanner = new Scanner(System.in);
+        Scanner scanner = new Scanner(new File("blocks.in"));
+        PrintWriter out = new PrintWriter("blocks.out");
+        //Scanner scanner = new Scanner(System.in);
         int x = scanner.nextInt();
         String[] words = new String[2*x];
         for(int i = 0; i < 2*x ; i++){
             words[i] = scanner.next();
-            
-        }
-        System.out.println("\n");
-        for(int i = 0; i < 2*x ; i++){
-            System.out.println(words[i]);
             
         }
 
@@ -37,9 +32,10 @@ public class blockgame {
 
         }
         for(int k = 0; k<26;k++){
-            System.out.println(fin[k]);
+            out.println(fin[k]);
 
         
     }
+    out.close();
 }
 }

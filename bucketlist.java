@@ -23,6 +23,7 @@ public static void main(String[] args)throws IOException {
             }
         }
         out.println(max);
+        out.close();
         
 
 }

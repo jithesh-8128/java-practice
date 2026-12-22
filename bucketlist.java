@@ -18,14 +18,13 @@ public static void main(String[] args)throws IOException {
             for(int j = 0; j<3*x;j+=3){
                 if(y[i]<=y[j]){
                     max =max -Math.min(y[i+1],y[j+2]);
-                    
+                    j=3*x;
                 }
             }
         }
         out.println(max);
         out.close();
         
-
 
 }
 }

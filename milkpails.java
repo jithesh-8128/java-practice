@@ -12,8 +12,8 @@ public static void main(String[] args) throws IOException {
         int chinese = x*y -y -x; 
         int max  = 0;
         
-        for (int i = 0; i <= y; i++) {
-            for (int j = 0; j <= x; j++) {
+        for (int i = 0; i <= m/x; i++) {
+            for (int j = 0; j <= m/y; j++) {
             if (i*x+j*y<=m){
                 max = Math.max(i*x+j*y,max);
             }

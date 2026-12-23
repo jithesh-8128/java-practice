@@ -3,8 +3,8 @@ import java.util.*;
 
 public class milkpails {
 public static void main(String[] args) throws IOException {
-     Scanner scanner = new Scanner(new File("blist.in"));
-        PrintWriter out = new PrintWriter("blist.out");
+     Scanner scanner = new Scanner(new File("pails.in"));
+        PrintWriter out = new PrintWriter("pails.out");
        // Scanner scanner = new Scanner(System.in);
         int x = scanner.nextInt();
         int y = scanner.nextInt();

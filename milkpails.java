@@ -3,16 +3,16 @@ import java.util.*;
 
 public class milkpails {
 public static void main(String[] args) throws IOException {
-     //Scanner scanner = new Scanner(new File("blist.in"));
-        //PrintWriter out = new PrintWriter("blist.out");
-        Scanner scanner = new Scanner(System.in);
+     Scanner scanner = new Scanner(new File("blist.in"));
+        PrintWriter out = new PrintWriter("blist.out");
+       // Scanner scanner = new Scanner(System.in);
         int x = scanner.nextInt();
         int y = scanner.nextInt();
         int m = scanner.nextInt();
         int chinese = x*y -y -x; 
         int max  = 0;
         if(chinese<=m){
-            System.out.println(m);
+            out.println(m);
 
         }
         for (int i = 0; i < y; i++) {
@@ -22,7 +22,8 @@ public static void main(String[] args) throws IOException {
             }
         }
         }
-        System.out.println(max);
+        out.println(max);
+        out.close();
     
 }
 }

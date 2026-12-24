@@ -2,9 +2,9 @@ import java.io.*;
 import java.util.*;
 public class cowgym {
     public static void main(String[] args) throws IOException {
-        //Scanner scanner = new Scanner(new File("gymnastics.in"));
-        //PrintWriter out = new PrintWriter("gymnastics.out");
-        Scanner scanner = new Scanner(System.in);
+        Scanner scanner = new Scanner(new File("gymnastics.in"));
+        PrintWriter out = new PrintWriter("gymnastics.out");
+        //Scanner scanner = new Scanner(System.in);
         int k = scanner.nextInt();
         int n = scanner.nextInt();
         int c1 = 0;
@@ -35,5 +35,6 @@ public class cowgym {
                 }
             }
          }   
-System.out.println(max);
+out.println(max);
+out.close();
 }}
